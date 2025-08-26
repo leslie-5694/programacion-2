@@ -1,0 +1,18 @@
+RESULTADOS ACADÉMICOS
+------------------------
+Estudiante: Juan Pérez
+Promedio: 8.50
+------------------------
+Estudiante: María González
+Promedio: 9.33
+------------------------
+Estudiante: Carlos Rodríguez
+Promedio: 7.90
+------------------------
+
+RESUMEN DE LA CLASE
+------------------------
+Promedio General: 8.58
+Mejor Estudiante: María González (Promedio: 9.33)
+Peor Estudiante: Carlos Rodríguez (Promedio: 7.90)
+------------------------
